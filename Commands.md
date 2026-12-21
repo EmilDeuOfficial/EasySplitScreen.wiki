@@ -3,7 +3,7 @@
 Main command: `/splitscreen`
 Alias: `/ess`
 
-These are client commands. They work only in your own singleplayer world and need no permission.
+These are client commands. They work only in your own singleplayer world.
 
 ## Overview
 

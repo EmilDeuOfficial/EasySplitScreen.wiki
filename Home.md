@@ -25,7 +25,6 @@ This means:
 |---|---|
 | [Installation](Installation) | Requirements, install steps, updating |
 | [Commands](Commands) | The `/splitscreen` commands |
-| [Permissions](Permissions) | Who may use it |
 | [Configuration](Configuration) | Every setting explained |
 | [FAQ](FAQ) | Common questions and troubleshooting |
 
