@@ -2,8 +2,6 @@
 
 Change the settings with Mod Menu, or edit `config/easysplitscreen.properties` and run `/splitscreen reload`. Changed settings apply the next time split screen starts.
 
----
-
 ## Default config
 
 ```properties
@@ -15,8 +13,6 @@ prepare=AUTO
 profiles=Player2
 playerOne=KEYBOARD
 ```
-
----
 
 ## `layout`
 
@@ -52,8 +48,6 @@ What player 1 plays with:
 
 - `KEYBOARD`: every controller belongs to player 2
 - `CONTROLLER`: player 1 keeps the controller they use, the next controller joins as player 2
-
----
 
 ## Player 2's own settings
 

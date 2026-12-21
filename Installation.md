@@ -16,8 +16,6 @@ On Minecraft 1.21.0 use Fabric API 0.104.0+1.21.1 or newer, it also runs on 1.21
 
 Forge, NeoForge and Quilt are **not** supported.
 
----
-
 ## Step-by-step
 
 ### 1. Install Fabric Loader
@@ -47,13 +45,9 @@ Put it into the same `mods/` folder.
 
 Open a singleplayer world. Split screen works only in your own world, never on a server.
 
----
-
 ## First use
 
 Press Options (Start) on a controller, or open the pause menu and click **Splitscreen**. Pick a name for player 2. The second game starts, joins your world and both windows arrange themselves.
-
----
 
 ## Updating
 
@@ -62,8 +56,6 @@ Press Options (Start) on a controller, or open the pause menu and click **Splits
 3. Start the game
 
 Settings and the folders of player 2 are kept.
-
----
 
 ## Uninstalling
 

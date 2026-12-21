@@ -2,8 +2,6 @@
 
 Welcome to the **EasySplitScreen** wiki. Use the sidebar to navigate between pages.
 
----
-
 ## What is EasySplitScreen?
 
 EasySplitScreen opens a split screen for a second player from your running Minecraft game. Player 2 gets a game of their own on the same computer, with their own settings, HUD and graphics options.
@@ -13,8 +11,6 @@ This means:
 - Sodium, Iris and shader packs work for both players, each with their own settings
 - Mods that keep global state (Xaero's maps, Zoomify, Jade, Simple Voice Chat) stay separate for each player
 
----
-
 ## Quick Start
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) for your Minecraft version
@@ -22,8 +18,6 @@ This means:
 3. Drop `EasySplitScreen_1.0_1.21.x.jar` or `EasySplitScreen_1.0_26.x.jar` into `mods/`, whichever matches your Minecraft version
 4. Open a singleplayer world
 5. Press Options (Start) on a free controller, or open the pause menu and click **Splitscreen**, then pick a name
-
----
 
 ## Wiki Pages
 
@@ -34,8 +28,6 @@ This means:
 | [Permissions](Permissions) | Who may use it |
 | [Configuration](Configuration) | Every setting explained |
 | [FAQ](FAQ) | Common questions and troubleshooting |
-
----
 
 ## Compatibility
 

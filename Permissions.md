@@ -2,8 +2,6 @@
 
 EasySplitScreen needs no permissions. It is a client mod and works only in your own singleplayer world, so there are no permission levels and no LuckPerms setup.
 
----
-
 ## Who can join
 
 Only the second game that the mod starts itself can join, and only from your own computer:
