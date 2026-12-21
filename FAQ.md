@@ -18,7 +18,7 @@ The mod turns the pause menu opened by a controller into the name picker. If it 
 
 ### Player 2's controller does nothing
 
-The controller has to be connected before the second game has loaded. If it was switched on later, the mod hands it over after a few seconds. Controlify must support your controller.
+Switch the controller on before you start split screen. When player 1 plays with keyboard and mouse, player 2 takes whichever controller Controlify finds, also one that shows up a little later. Controlify must support your controller.
 
 ### The second window is behind the task bar
 

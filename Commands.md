@@ -32,7 +32,7 @@ Stops split screen. Player 2 leaves and their game closes. Your window goes back
 
 ## `/splitscreen status`
 
-Shows whether split screen is running, the name of player 2 and the current settings.
+Shows whether split screen is running, then the name of player 2, the layout and the frame rate limit.
 
 ---
 
